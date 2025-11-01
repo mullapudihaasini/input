@@ -12,13 +12,13 @@ header{
     height: 50px;
     line-height: 50px;
     font-weight: bold;
-    background: dodgerblue;
+    background: rgb(130, 0, 19);
     color: white;
 }
 footer{
     height: 30px;
     line-height: 30px;
-    background: dodgerblue;
+    background: rgb(130, 0, 19);
     color:white;
     font-size: 8pt;
 }
@@ -50,7 +50,7 @@ section h1{
 }
 section button{
     margin-left: 10px;
-    background: dodgerblue;
+    background: rgb(233, 96, 117);
     color: white;
     border: none;
     cursor: pointer;
@@ -58,6 +58,6 @@ section button{
     padding: 5px;
 }
 section button:hover{
-    background: blue;
+    background: palevioletred;
 }
 
